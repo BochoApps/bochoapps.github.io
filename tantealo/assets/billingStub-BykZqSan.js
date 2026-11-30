@@ -1,0 +1,1 @@
+var e={available:async()=>!1,adsRemoved:async()=>!1,price:async()=>null,buy:async()=>!1,restore:async()=>!1};export{e as billingStub};

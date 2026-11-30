@@ -1,0 +1,1 @@
+var e={init:async()=>!1,showBanner:async()=>{},hideBanner:async()=>{},onBannerHeight:()=>()=>{},prepareInterstitial:async()=>{},showInterstitial:async()=>!1,showPrivacyOptions:async()=>!1};export{e as adsStub};
