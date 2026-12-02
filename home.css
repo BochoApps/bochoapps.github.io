@@ -8,15 +8,17 @@ body.home {
   --paper: #f6efe2; --dots: #dccfb9; --ink: #2b2420; --soft: #5f5148; --card: #fffdf8; --line: #e3d6c1;
   --red: #b8412b; --tape: rgba(240, 110, 90, .5); --tape2: rgba(205, 188, 150, .6); --shade: rgba(60, 40, 20, .16);
   background: var(--paper) radial-gradient(var(--dots) 1px, transparent 1px) 0 0 / 22px 22px;
+  --fg: var(--ink);
   color: var(--ink); font: 400 17px/1.6 "DM Sans", system-ui, sans-serif;
 }
 @media (prefers-color-scheme: dark) {
-  body.home {
-    --paper: #1d1713; --dots: transparent; --ink: #f3e7d6; --soft: #cdbda8; --card: #2a211b; --line: #3a2e25;
+  :root:not([data-theme="light"]) body.home { --paper: #1d1713; --dots: transparent; --ink: #f3e7d6; --soft: #cdbda8; --card: #2a211b; --line: #3a2e25;
     --red: #ffb35c; --shade: rgba(0, 0, 0, .45);
-    background: var(--paper) radial-gradient(900px 700px at 0 -10%, rgba(255, 184, 92, .22), transparent 70%) no-repeat;
-  }
+    background: var(--paper) radial-gradient(900px 700px at 0 -10%, rgba(255, 184, 92, .22), transparent 70%) no-repeat; }
 }
+:root[data-theme="dark"] body.home { --paper: #1d1713; --dots: transparent; --ink: #f3e7d6; --soft: #cdbda8; --card: #2a211b; --line: #3a2e25;
+  --red: #ffb35c; --shade: rgba(0, 0, 0, .45);
+  background: var(--paper) radial-gradient(900px 700px at 0 -10%, rgba(255, 184, 92, .22), transparent 70%) no-repeat; }
 .home main { max-width: 940px; }
 .home a { color: var(--red); }
 .home h1, .home h2, .home h3 { font-family: Fraunces, Georgia, serif; letter-spacing: -.01em; }
@@ -78,18 +80,29 @@ body.home {
 
 /* Dark: the evening lamp. Bocho glows in a round frame, apps hang in wooden frames. */
 @media (prefers-color-scheme: dark) {
-  .home .polaroid { padding: 0; transform: none; background: none; box-shadow: none; text-align: center; }
-  .home .polaroid img { border-radius: 50%; padding: 6px; background: linear-gradient(145deg, #ffcf8a, #8a5a2e); box-shadow: 0 0 70px rgba(255, 170, 80, .35); }
-  .home .polaroid::before { display: none; }
-  .home .polaroid figcaption { position: static; margin-top: 18px; color: var(--soft); }
-  .home .appcard, .home .appcard:nth-of-type(odd), .home .appcard:nth-of-type(even) { transform: none; background: none; box-shadow: none; padding: 0; }
-  .home .appcard:hover { transform: translateY(-3px); box-shadow: none; }
-  .home .appcard::before { display: none; }
-  .home .appcard .fg, .home .appcard.featured .fg { border: 9px solid #5a3b22; border-radius: 6px; box-shadow: 0 14px 30px rgba(0, 0, 0, .5), inset 0 0 0 1px rgba(255, 220, 170, .15); background: #5a3b22; }
-  .home .appcard .body { padding: 16px 2px 0; }
-  .home .value { background: var(--card); }
-  .home .btn-linkedin { box-shadow: none; }
+  :root:not([data-theme="light"]) .home .polaroid { padding: 0; transform: none; background: none; box-shadow: none; text-align: center; }
+  :root:not([data-theme="light"]) .home .polaroid img { border-radius: 50%; padding: 6px; background: linear-gradient(145deg, #ffcf8a, #8a5a2e); box-shadow: 0 0 70px rgba(255, 170, 80, .35); }
+  :root:not([data-theme="light"]) .home .polaroid::before { display: none; }
+  :root:not([data-theme="light"]) .home .polaroid figcaption { position: static; margin-top: 18px; color: var(--soft); }
+  :root:not([data-theme="light"]) .home .appcard, :root:not([data-theme="light"]) .home .appcard:nth-of-type(odd), :root:not([data-theme="light"]) .home .appcard:nth-of-type(even) { transform: none; background: none; box-shadow: none; padding: 0; }
+  :root:not([data-theme="light"]) .home .appcard:hover { transform: translateY(-3px); box-shadow: none; }
+  :root:not([data-theme="light"]) .home .appcard::before { display: none; }
+  :root:not([data-theme="light"]) .home .appcard .fg, :root:not([data-theme="light"]) .home .appcard.featured .fg { border: 9px solid #5a3b22; border-radius: 6px; box-shadow: 0 14px 30px rgba(0, 0, 0, .5), inset 0 0 0 1px rgba(255, 220, 170, .15); background: #5a3b22; }
+  :root:not([data-theme="light"]) .home .appcard .body { padding: 16px 2px 0; }
+  :root:not([data-theme="light"]) .home .value { background: var(--card); }
+  :root:not([data-theme="light"]) .home .btn-linkedin { box-shadow: none; }
 }
+:root[data-theme="dark"] .home .polaroid { padding: 0; transform: none; background: none; box-shadow: none; text-align: center; }
+:root[data-theme="dark"] .home .polaroid img { border-radius: 50%; padding: 6px; background: linear-gradient(145deg, #ffcf8a, #8a5a2e); box-shadow: 0 0 70px rgba(255, 170, 80, .35); }
+:root[data-theme="dark"] .home .polaroid::before { display: none; }
+:root[data-theme="dark"] .home .polaroid figcaption { position: static; margin-top: 18px; color: var(--soft); }
+:root[data-theme="dark"] .home .appcard, :root[data-theme="dark"] .home .appcard:nth-of-type(odd), :root[data-theme="dark"] .home .appcard:nth-of-type(even) { transform: none; background: none; box-shadow: none; padding: 0; }
+:root[data-theme="dark"] .home .appcard:hover { transform: translateY(-3px); box-shadow: none; }
+:root[data-theme="dark"] .home .appcard::before { display: none; }
+:root[data-theme="dark"] .home .appcard .fg, :root[data-theme="dark"] .home .appcard.featured .fg { border: 9px solid #5a3b22; border-radius: 6px; box-shadow: 0 14px 30px rgba(0, 0, 0, .5), inset 0 0 0 1px rgba(255, 220, 170, .15); background: #5a3b22; }
+:root[data-theme="dark"] .home .appcard .body { padding: 16px 2px 0; }
+:root[data-theme="dark"] .home .value { background: var(--card); }
+:root[data-theme="dark"] .home .btn-linkedin { box-shadow: none; }
 
 @media (max-width: 760px) {
   .home .site-header { gap: 10px; }
@@ -103,5 +116,24 @@ body.home {
   .home .section-title { font-size: 1.6rem; margin-top: 56px; }
 }
 @media (max-width: 400px) { .home .wordmark svg { display: none; } .home .site-header nav a:first-child { display: none; } }
-@media (prefers-color-scheme: dark) and (max-width: 760px) { .home .polaroid { width: 180px; } }
+@media (prefers-color-scheme: dark) and (max-width: 760px) {
+  :root:not([data-theme="light"]) .home .polaroid { width: 180px; }
+}
+@media (max-width: 760px) {
+  :root[data-theme="dark"] .home .polaroid { width: 180px; }
+}
 @media (prefers-reduced-motion: reduce) { .home .appcard, .home .appcard:hover { transition: none; } }
+
+/* Header controls: language with its flag, and the light/dark switch */
+.home .site-header nav { display: flex; align-items: center; }
+.home .lang { display: inline-flex; align-items: center; gap: 7px; padding: 4px 11px 4px 7px; font-weight: 700; color: var(--ink); text-decoration: none; }
+.home .lang svg { width: 22px; height: 15px; border-radius: 3px; box-shadow: 0 0 0 1px rgba(0,0,0,.12); flex: none; }
+.home .theme-toggle { margin-left: 12px; width: 38px; height: 38px; border-radius: 50%; border: 1.5px solid var(--line); background: var(--card); color: var(--ink); display: inline-grid; place-items: center; cursor: pointer; padding: 0; }
+.home .theme-toggle:hover { border-color: var(--soft); }
+.home .theme-toggle svg { width: 19px; height: 19px; }
+.home .theme-toggle .moon { display: none; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .home .theme-toggle .sun { display: none; } :root:not([data-theme="light"]) .home .theme-toggle .moon { display: block; } }
+:root[data-theme="dark"] .home .theme-toggle .sun { display: none; }
+:root[data-theme="dark"] .home .theme-toggle .moon { display: block; }
+.home .theme-toggle:focus-visible, .home .lang:focus-visible { outline: 3px solid var(--red); outline-offset: 2px; }
+@media (max-width: 760px) { .home .theme-toggle { width: 34px; height: 34px; margin-left: 8px; } .home .lang { padding: 3px 9px 3px 6px; } }
