@@ -22,36 +22,52 @@
 <link rel="alternate" hreflang="x-default" href="https://bochoapps.com/">
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="apple-touch-icon" href="touchit/img/icon-180.png">
-<link rel="preload" href="fonts/nunito-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/dmsans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="home.css">
 </head>
-<body>
+<body class="home">
 <main>
 <header class="site-header">
- <a class="wordmark" href="./">Bocho<b>Apps</b></a>
+ <a class="wordmark" href="./"><svg viewBox="0 0 64 40" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 33C8 22 18 14 31 14c9 0 15 4 18 9"/><path d="M49 23l2-8 4 6 5-3-1 9c1 4-2 7-7 7H12"/><path d="M12 34c-8 0-9-7-4-8 3-.5 5 2 3 4"/><path d="M52 28.5q2 1.5 4 0"/></svg><span>Bocho<b>Apps</b></span></a>
  <nav><a href="#apps">Apps</a><a href="mailto:support@bochoapps.com">Contact</a><a class="lang" href="es/" hreflang="es" lang="es">ES</a></nav>
 </header>
 
-<section class="about" id="about">
- <img class="about-photo" src="img/bocho.webp" alt="Bocho, a black cat, asleep on the sofa" width="210" height="210">
+<section class="hero" id="about">
+ <figure class="polaroid"><img src="img/bocho.webp" alt="Bocho, a black cat, asleep on the sofa" width="210" height="210"><figcaption>Bocho, head of QA</figcaption></figure>
  <div>
-  <h1>Hi, I'm Bocho.</h1>
-  <p>Well, Bocho is the black cat in the photo. Bocho gave the studio its name and supervises every release, usually from the sofa and usually asleep.</p>
-  <p>The apps are made by Bocho's human, a site reliability engineer in Madrid who keeps large systems running by day and builds small apps and games in the evenings. Every one of them is designed, built and supported by one person, so if you write to support, I'm the one who answers.</p>
-  <p class="about-links"><a href="https://www.linkedin.com/in/jmottosanchez/">Say hi on LinkedIn</a> · <a href="mailto:support@bochoapps.com">support@bochoapps.com</a></p>
+  <h1>Small apps, made at home <i>with a cat</i> nearby.</h1>
+  <p>Hi, I'm Bocho's human. Bocho is the black cat in the photo, who gave the studio its name and supervises every release, usually asleep on the sofa.</p>
+  <p>I'm a site reliability engineer in Madrid: I keep big systems running by day and build little apps and games in the evenings. Everything here is designed, built and supported by one person, so if you write to support, I'm the one who answers.</p>
+  <div class="hero-actions">
+   <a class="btn btn-linkedin" href="https://www.linkedin.com/in/jmottosanchez/"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>Connect on LinkedIn</a>
+   <a class="btn btn-mail" href="mailto:support@bochoapps.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg>Email me</a>
+  </div>
  </div>
 </section>
 
-<h2 class="section-title" id="apps">Apps and games</h2>
+<h2 class="section-title" id="apps">On the workbench</h2>
 <section class="apps">
  <a class="appcard tantealo featured" href="tantealo/">
   <img class="fg" src="img/tantealo-card.jpg" alt="" width="1200" height="627">
   <div class="body">
-   <img src="img/tantealo-icon.webp" alt="" width="52" height="52">
+   <img src="img/tantealo-icon.webp" alt="" width="44" height="44">
    <div>
     <h3>Tantealo</h3>
     <p>A party game for 2 to 15 friends in the same room, each on their own phone. One reads a question and secretly picks an answer; everyone else guesses and bets on it. Nothing to install.</p>
     <span class="tag">Party game · Play now in your browser</span>
+   </div>
+  </div>
+ </a>
+ <a class="appcard eerieforest featured" href="eerieforest/">
+  <img class="fg" src="eerieforest/img/og.jpg" alt="" width="1200" height="627" loading="lazy">
+  <div class="body">
+   <img src="eerieforest/img/icon.webp" alt="" width="44" height="44">
+   <div>
+    <h3>Eerie Forest</h3>
+    <p>A moonlit forest to wander at night: mist, a ruined chapel, a lit window, and things that happen when you are not quite looking. Every tree and every sound is made by code.</p>
+    <span class="tag">Experience · Desktop Chrome or Edge</span>
    </div>
   </div>
  </a>
@@ -60,9 +76,9 @@
   <a class="playlink" href="tantealo/">Play in the browser</a>
  </div>
  <a class="appcard touchit" href="touchit/">
-  <img class="fg" src="touchit/img/og.jpg" alt="" width="1200" height="627">
+  <img class="fg" src="touchit/img/og.jpg" alt="" width="1200" height="627" loading="lazy">
   <div class="body">
-   <img src="touchit/img/icon.webp" alt="" width="52" height="52">
+   <img src="touchit/img/icon.webp" alt="" width="44" height="44">
    <div>
     <h3>TouchIT</h3>
     <p>Put your finger on the button and don't let go. Play alone, with up to 8 friends on one phone, or against the world on the online leaderboard.</p>
@@ -71,24 +87,13 @@
   </div>
  </a>
  <a class="appcard wallpaperheaven" href="wallpaperheaven/">
-  <img class="fg" src="wallpaperheaven/img/og.jpg" alt="" width="1200" height="627">
+  <img class="fg" src="wallpaperheaven/img/og.jpg" alt="" width="1200" height="627" loading="lazy">
   <div class="body">
-   <img src="wallpaperheaven/img/icon.webp" alt="" width="52" height="52">
+   <img src="wallpaperheaven/img/icon.webp" alt="" width="44" height="44">
    <div>
     <h3>Wallpaper Heaven</h3>
     <p>Find wallpapers from Wallhaven, Wikimedia Commons, Openverse, NASA and art museums, see them the way they'll look on your phone, and change your wallpaper on a schedule.</p>
     <span class="tag">Wallpapers · Coming soon to Google Play</span>
-   </div>
-  </div>
- </a>
- <a class="appcard eerieforest featured" href="eerieforest/">
-  <img class="fg" src="eerieforest/img/og.jpg" alt="" width="1200" height="627">
-  <div class="body">
-   <img src="eerieforest/img/icon.webp" alt="" width="52" height="52">
-   <div>
-    <h3>Eerie Forest</h3>
-    <p>A moonlit forest to wander at night: mist, a ruined chapel, a lit window, and things that happen when you are not quite looking. Every tree and every sound is made by code.</p>
-    <span class="tag">Experience · Desktop Chrome or Edge</span>
    </div>
   </div>
  </a>

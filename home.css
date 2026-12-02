@@ -1,0 +1,107 @@
+/* Home page only: "cosy workshop". Light = paper workbench, dark = the same workshop under an evening lamp.
+   Loaded after style.css on index.html and es/index.html. Fonts are hosted here (SIL OFL, see fonts/*-OFL.txt). */
+@font-face { font-family: Fraunces; font-style: normal; font-weight: 500 800; font-display: swap; src: url("fonts/fraunces.woff2") format("woff2"); }
+@font-face { font-family: Fraunces; font-style: italic; font-weight: 500 700; font-display: swap; src: url("fonts/fraunces-italic.woff2") format("woff2"); }
+@font-face { font-family: "DM Sans"; font-style: normal; font-weight: 400 700; font-display: swap; src: url("fonts/dmsans.woff2") format("woff2"); }
+
+body.home {
+  --paper: #f6efe2; --dots: #dccfb9; --ink: #2b2420; --soft: #5f5148; --card: #fffdf8; --line: #e3d6c1;
+  --red: #b8412b; --tape: rgba(240, 110, 90, .5); --tape2: rgba(205, 188, 150, .6); --shade: rgba(60, 40, 20, .16);
+  background: var(--paper) radial-gradient(var(--dots) 1px, transparent 1px) 0 0 / 22px 22px;
+  color: var(--ink); font: 400 17px/1.6 "DM Sans", system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  body.home {
+    --paper: #1d1713; --dots: transparent; --ink: #f3e7d6; --soft: #cdbda8; --card: #2a211b; --line: #3a2e25;
+    --red: #ffb35c; --shade: rgba(0, 0, 0, .45);
+    background: var(--paper) radial-gradient(900px 700px at 0 -10%, rgba(255, 184, 92, .22), transparent 70%) no-repeat;
+  }
+}
+.home main { max-width: 940px; }
+.home a { color: var(--red); }
+.home h1, .home h2, .home h3 { font-family: Fraunces, Georgia, serif; letter-spacing: -.01em; }
+
+/* Header */
+.home .site-header { padding-bottom: 36px; }
+.home .wordmark { font: 700 1.6rem/1 Fraunces, Georgia, serif; color: var(--ink); display: inline-flex; align-items: center; gap: 10px; }
+.home .wordmark b { color: inherit; font-weight: 700; }
+.home .wordmark svg { width: 52px; height: auto; stroke: currentColor; }
+.home .site-header nav a { color: var(--soft); font-weight: 700; }
+.home .site-header nav a:hover { color: var(--ink); }
+.home .lang { border-color: var(--line); }
+
+/* Hero: Bocho's photo taped in, then who makes the apps */
+.home .hero { display: grid; grid-template-columns: 240px 1fr; gap: 48px; align-items: center; margin: 8px 0 0; }
+.home .polaroid { margin: 0; background: #fff; padding: 12px 12px 44px; box-shadow: 0 8px 22px var(--shade); transform: rotate(-4deg); position: relative; }
+.home .polaroid img { width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; display: block; }
+.home .polaroid figcaption { position: absolute; left: 0; right: 0; bottom: 11px; text-align: center; font: italic 600 1.15rem/1 Fraunces, Georgia, serif; color: #4a3d33; }
+.home .polaroid::before { content: ""; position: absolute; width: 96px; height: 26px; top: -13px; left: 50%; margin-left: -48px; background: var(--tape); transform: rotate(3deg); }
+.home .hero h1 { font-size: 3.1rem; font-weight: 800; line-height: 1.03; margin: 0 0 16px; }
+.home .hero h1 i { font-weight: 600; color: var(--red); }
+.home .hero p { color: var(--soft); font-size: 1.08rem; margin: 0 0 10px; max-width: 560px; }
+.home .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 22px; }
+.home .btn { display: inline-flex; align-items: center; gap: 10px; padding: 11px 18px 11px 14px; border-radius: 12px; font-weight: 700; font-size: 1rem; text-decoration: none; line-height: 1; }
+.home .btn svg { width: 20px; height: 20px; flex: none; }
+.home .btn-linkedin { background: #0a66c2; color: #fff; box-shadow: 0 3px 0 #084c91; }
+.home .btn-linkedin:hover { background: #0958a8; }
+.home .btn-mail { background: var(--card); color: var(--ink); border: 1.5px solid var(--line); }
+.home .btn-mail:hover { border-color: var(--soft); }
+
+/* Section titles with a dashed rule, like a line drawn across the page */
+.home .section-title { font: 800 1.9rem/1 Fraunces, Georgia, serif; margin: 72px 0 28px; display: flex; align-items: center; gap: 14px; }
+.home .section-title::after { content: ""; flex: 1; border-top: 2px dashed var(--line); }
+
+/* Apps: index cards pinned with tape */
+.home .apps { display: grid; grid-template-columns: 1fr 1fr; gap: 34px 30px; }
+.home .appcard { background: var(--card); border: 0; border-radius: 3px; padding: 11px 11px 20px; box-shadow: 0 5px 16px var(--shade); position: relative; overflow: visible; color: var(--ink); }
+.home .appcard:nth-of-type(odd) { transform: rotate(-1.1deg); }
+.home .appcard:nth-of-type(even) { transform: rotate(.9deg); }
+.home .appcard:hover { transform: rotate(0) translateY(-3px); box-shadow: 0 12px 28px var(--shade); }
+.home .appcard::before { content: ""; position: absolute; top: -11px; left: 50%; width: 76px; height: 22px; margin-left: -38px; background: var(--tape2); transform: rotate(-2deg); z-index: 1; }
+.home .appcard.featured { grid-column: auto; flex-direction: column; }
+.home .appcard .fg, .home .appcard.featured .fg { width: 100%; aspect-ratio: 1200 / 627; object-fit: cover; background: none; border-radius: 1px; }
+.home .appcard .body { padding: 14px 6px 0; gap: 12px; }
+.home .appcard .body img { width: 44px; height: 44px; border-radius: 11px; }
+.home .appcard h3 { font-size: 1.35rem; font-weight: 700; margin: 0 0 4px; }
+.home .appcard p { color: var(--soft); font-size: .95rem; }
+.home .tag { background: none; padding: 0; margin-top: 10px; color: var(--red); font-size: .74rem; font-weight: 700; letter-spacing: .07em; text-transform: uppercase; border-radius: 0; }
+.home .play-row { grid-column: 1 / -1; }
+
+/* Promises: notes pinned to the board */
+.home .value-grid { gap: 22px; }
+.home .value { background: var(--card); border: 0; border-top: 0; border-radius: 3px; padding: 22px 20px 20px; box-shadow: 0 4px 12px var(--shade); position: relative; }
+.home .value::before { content: ""; position: absolute; top: 10px; left: 50%; width: 12px; height: 12px; margin-left: -6px; border-radius: 50%; background: var(--red); box-shadow: 0 2px 2px var(--shade); }
+.home .value h3 { font-size: 1.2rem; margin: 10px 0 6px; }
+.home .value p { color: var(--soft); }
+
+.home footer { border-top: 2px dashed var(--line); color: var(--soft); }
+
+/* Dark: the evening lamp. Bocho glows in a round frame, apps hang in wooden frames. */
+@media (prefers-color-scheme: dark) {
+  .home .polaroid { padding: 0; transform: none; background: none; box-shadow: none; text-align: center; }
+  .home .polaroid img { border-radius: 50%; padding: 6px; background: linear-gradient(145deg, #ffcf8a, #8a5a2e); box-shadow: 0 0 70px rgba(255, 170, 80, .35); }
+  .home .polaroid::before { display: none; }
+  .home .polaroid figcaption { position: static; margin-top: 18px; color: var(--soft); }
+  .home .appcard, .home .appcard:nth-of-type(odd), .home .appcard:nth-of-type(even) { transform: none; background: none; box-shadow: none; padding: 0; }
+  .home .appcard:hover { transform: translateY(-3px); box-shadow: none; }
+  .home .appcard::before { display: none; }
+  .home .appcard .fg, .home .appcard.featured .fg { border: 9px solid #5a3b22; border-radius: 6px; box-shadow: 0 14px 30px rgba(0, 0, 0, .5), inset 0 0 0 1px rgba(255, 220, 170, .15); background: #5a3b22; }
+  .home .appcard .body { padding: 16px 2px 0; }
+  .home .value { background: var(--card); }
+  .home .btn-linkedin { box-shadow: none; }
+}
+
+@media (max-width: 760px) {
+  .home .site-header { gap: 10px; }
+  .home .wordmark { font-size: 1.3rem; gap: 6px; }
+  .home .wordmark svg { width: 36px; }
+  .home .site-header nav a { margin-left: 12px; font-size: .9rem; }
+  .home .hero { grid-template-columns: 1fr; gap: 28px; }
+  .home .polaroid { width: 200px; margin-left: 8px; }
+  .home .hero h1 { font-size: 2.3rem; }
+  .home .apps { grid-template-columns: 1fr; }
+  .home .section-title { font-size: 1.6rem; margin-top: 56px; }
+}
+@media (max-width: 400px) { .home .wordmark svg { display: none; } .home .site-header nav a:first-child { display: none; } }
+@media (prefers-color-scheme: dark) and (max-width: 760px) { .home .polaroid { width: 180px; } }
+@media (prefers-reduced-motion: reduce) { .home .appcard, .home .appcard:hover { transition: none; } }
