@@ -65,6 +65,7 @@ main > .site-header { padding-top: 0; }
 .appcard.featured .fg { width: 52%; flex: none; aspect-ratio: auto; object-fit: contain; background: #fff4e0; }
 .appcard.featured .body { align-self: center; }
 .appcard.eerieforest .fg { object-fit: cover; background: #0b1016; }
+.appcard.tantealo .fg { background: #5F3DF0; }
 .appcard .body img { width: 52px; height: 52px; border-radius: 14px; flex: none; }
 .appcard h2, .appcard h3 { margin: 0 0 4px; font-size: 1.2rem; }
 .appcard p { margin: 0; color: var(--muted); font-size: .95rem; line-height: 1.5; }
