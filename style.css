@@ -9,22 +9,27 @@
   --bg: #fffaf6; --fg: #2a211e; --muted: #6f6560; --line: #efe4dc; --card: #ffffff;
   --brand: #f0645a; --accent: #c53f33; --tint: #fff1e6; --shadow: rgba(60, 30, 20, .10);
 }
-@media (prefers-color-scheme: dark) {
-  :root { --bg: #14121a; --fg: #eeeaf4; --muted: #a59fb2; --line: #2a2733; --card: #1d1a25; --tint: #1d1a25; --shadow: rgba(0, 0, 0, .35); }
-}
 /* Each app page sets its own accent color with a class on <body>. */
 .touchit { --accent: #c53f33; --tint: #fff1e6; }
 .wallpaperheaven { --accent: #6750e5; --tint: #efeaff; }
 .tantealo { --accent: #5b3ae8; --tint: #efeaff; }
 .eerieforest { --accent: #1f6b50; --tint: #e3f3ec; }
+/* Dark: follows the device, unless the visitor picked a theme with the switch (theme.js sets data-theme on <html>). */
 @media (prefers-color-scheme: dark) {
-  .touchit { --accent: #ff7a6e; --tint: #2a1d1b; }
-  .wallpaperheaven { --accent: #a597ff; --tint: #221d36; }
-  .tantealo { --accent: #b3a4ff; --tint: #221d36; }
-  .eerieforest { --accent: #9fe3c4; --tint: #17251f; }
-  /* Invite pages (friend/room/challenge) put white text on the accent; the light dark-mode accent needs dark text. */
-  body .button:not(.secondary) { color: #14121a; }
+  :root:not([data-theme="light"]) { --bg: #14121a; --fg: #eeeaf4; --muted: #a59fb2; --line: #2a2733; --card: #1d1a25; --tint: #1d1a25; --shadow: rgba(0, 0, 0, .35); }
+  :root:not([data-theme="light"]) .touchit { --accent: #ff7a6e; --tint: #2a1d1b; }
+  :root:not([data-theme="light"]) .wallpaperheaven { --accent: #a597ff; --tint: #221d36; }
+  :root:not([data-theme="light"]) .tantealo { --accent: #b3a4ff; --tint: #221d36; }
+  :root:not([data-theme="light"]) .eerieforest { --accent: #9fe3c4; --tint: #17251f; }
+  /* Invite pages put white text on the accent; the light dark-mode accent needs dark text (so does "Play now"). */
+  :root:not([data-theme="light"]) body .button:not(.secondary), :root:not([data-theme="light"]) .playnow { color: #14121a; }
 }
+:root[data-theme="dark"] { --bg: #14121a; --fg: #eeeaf4; --muted: #a59fb2; --line: #2a2733; --card: #1d1a25; --tint: #1d1a25; --shadow: rgba(0, 0, 0, .35); }
+:root[data-theme="dark"] .touchit { --accent: #ff7a6e; --tint: #2a1d1b; }
+:root[data-theme="dark"] .wallpaperheaven { --accent: #a597ff; --tint: #221d36; }
+:root[data-theme="dark"] .tantealo { --accent: #b3a4ff; --tint: #221d36; }
+:root[data-theme="dark"] .eerieforest { --accent: #9fe3c4; --tint: #17251f; }
+:root[data-theme="dark"] body .button:not(.secondary), :root[data-theme="dark"] .playnow { color: #14121a; }
 
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--bg); color: var(--fg); font: 500 17px/1.6 Nunito, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; -webkit-font-smoothing: antialiased; }
@@ -146,11 +151,13 @@ footer.split { display: flex; flex-wrap: wrap; justify-content: space-between; g
 .wordmark svg { width: 44px; height: auto; stroke: currentColor; flex: none; }
 .lang { display: inline-flex; align-items: center; gap: 6px; }
 .lang svg { width: 20px; height: 14px; border-radius: 3px; box-shadow: 0 0 0 1px rgba(0,0,0,.12); flex: none; }
-/* App pages on phones: keep the menu on one line; the cat wordmark already links home, so "Apps" steps out */
+/* App pages on phones: keep the menu on one line. The cat wordmark already links home and support is in the footer,
+   so "Apps" and "Contact" step out, leaving the language and the light/dark switch. */
 .site-header nav { display: flex; align-items: center; white-space: nowrap; }
 @media (max-width: 420px) {
   body:not(.home) .wordmark svg { width: 34px; }
-  body:not(.home) .site-header nav a:first-child { display: none; }
+  body:not(.home) .site-header nav a:not(.lang) { display: none; }
+  body:not(.home) .site-header nav .lang { margin-left: 0; }
 }
 
 /* Tantealo page: the big "Play now" button, and the Google Play badge kept hidden until the app is public */
@@ -159,5 +166,15 @@ footer.split { display: flex; flex-wrap: wrap; justify-content: space-between; g
 .playnow small { font-weight: 700; font-size: .85rem; opacity: .9; }
 .playnow:hover { filter: brightness(1.08); }
 .playnow:focus-visible { outline: 3px solid var(--fg); outline-offset: 3px; }
-@media (prefers-color-scheme: dark) { .playnow { color: #14121a; } }
 [data-app-live="false"] { display: none !important; }
+
+/* Light/dark switch in the app page headers (same as the home page's) */
+.theme-toggle { margin-left: 14px; width: 36px; height: 36px; border-radius: 50%; border: 1.5px solid var(--line); background: var(--card); color: var(--fg); display: inline-grid; place-items: center; cursor: pointer; padding: 0; flex: none; }
+.theme-toggle:hover { border-color: var(--muted); }
+.theme-toggle:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+.theme-toggle svg { width: 18px; height: 18px; }
+.theme-toggle .moon { display: none; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .theme-toggle .sun { display: none; } :root:not([data-theme="light"]) .theme-toggle .moon { display: block; } }
+:root[data-theme="dark"] .theme-toggle .sun { display: none; }
+:root[data-theme="dark"] .theme-toggle .moon { display: block; }
+@media (max-width: 420px) { body:not(.home) .theme-toggle { width: 32px; height: 32px; margin-left: 10px; } }

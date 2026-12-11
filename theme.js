@@ -1,4 +1,4 @@
-// Light/dark switch for the home page. Without a choice the page follows the device setting; a click saves the
+// Light/dark switch (home and app pages; other pages just apply the saved choice). Without a choice the page follows the device setting; a click saves the
 // visitor's choice in this browser only. Loaded in <head> (not deferred) so a saved theme applies before the first paint.
 (function () {
   var key = "bochoapps-theme"

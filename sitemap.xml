@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+ <url>
+  <loc>https://bochoapps.com/</loc>
+  <xhtml:link rel="alternate" hreflang="en" href="https://bochoapps.com/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://bochoapps.com/es/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://bochoapps.com/"/>
+ </url>
+ <url>
+  <loc>https://bochoapps.com/es/</loc>
+  <xhtml:link rel="alternate" hreflang="en" href="https://bochoapps.com/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://bochoapps.com/es/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://bochoapps.com/"/>
+ </url>
+ <url>
+  <loc>https://bochoapps.com/tantealo-app/</loc>
+  <xhtml:link rel="alternate" hreflang="en" href="https://bochoapps.com/tantealo-app/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://bochoapps.com/es/tantealo-app/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://bochoapps.com/tantealo-app/"/>
+ </url>
+ <url>
+  <loc>https://bochoapps.com/es/tantealo-app/</loc>
+  <xhtml:link rel="alternate" hreflang="en" href="https://bochoapps.com/tantealo-app/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://bochoapps.com/es/tantealo-app/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://bochoapps.com/tantealo-app/"/>
+ </url>
+ <url>
+  <loc>https://bochoapps.com/touchit/</loc>
+  <xhtml:link rel="alternate" hreflang="en" href="https://bochoapps.com/touchit/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://bochoapps.com/es/touchit/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://bochoapps.com/touchit/"/>
+ </url>
+ <url>
+  <loc>https://bochoapps.com/es/touchit/</loc>
+  <xhtml:link rel="alternate" hreflang="en" href="https://bochoapps.com/touchit/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://bochoapps.com/es/touchit/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://bochoapps.com/touchit/"/>
+ </url>
+ <url>
+  <loc>https://bochoapps.com/wallpaperheaven/</loc>
+  <xhtml:link rel="alternate" hreflang="en" href="https://bochoapps.com/wallpaperheaven/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://bochoapps.com/es/wallpaperheaven/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://bochoapps.com/wallpaperheaven/"/>
+ </url>
+ <url>
+  <loc>https://bochoapps.com/es/wallpaperheaven/</loc>
+  <xhtml:link rel="alternate" hreflang="en" href="https://bochoapps.com/wallpaperheaven/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://bochoapps.com/es/wallpaperheaven/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://bochoapps.com/wallpaperheaven/"/>
+ </url>
+ <url><loc>https://bochoapps.com/eerieforest/</loc></url>
+</urlset>
