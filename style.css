@@ -140,3 +140,15 @@ footer.split { display: flex; flex-wrap: wrap; justify-content: space-between; g
 .play-row[hidden] { display: none; }
 .playbtn { background: var(--accent); color: #fff; font-weight: 800; padding: 12px 22px; border-radius: 99px; text-decoration: none; }
 .playlink { color: var(--fg); font-weight: 700; text-decoration: underline; }
+
+/* Bocho the cat beside the wordmark, and the flag on the language link (same drawings as the home page) */
+.wordmark { display: inline-flex; align-items: center; gap: 8px; }
+.wordmark svg { width: 44px; height: auto; stroke: currentColor; flex: none; }
+.lang { display: inline-flex; align-items: center; gap: 6px; }
+.lang svg { width: 20px; height: 14px; border-radius: 3px; box-shadow: 0 0 0 1px rgba(0,0,0,.12); flex: none; }
+/* App pages on phones: keep the menu on one line; the cat wordmark already links home, so "Apps" steps out */
+.site-header nav { display: flex; align-items: center; white-space: nowrap; }
+@media (max-width: 420px) {
+  body:not(.home) .wordmark svg { width: 34px; }
+  body:not(.home) .site-header nav a:first-child { display: none; }
+}
