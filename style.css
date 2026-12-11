@@ -152,3 +152,12 @@ footer.split { display: flex; flex-wrap: wrap; justify-content: space-between; g
   body:not(.home) .wordmark svg { width: 34px; }
   body:not(.home) .site-header nav a:first-child { display: none; }
 }
+
+/* Tantealo page: the big "Play now" button, and the Google Play badge kept hidden until the app is public */
+.cta { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+.playnow { display: inline-flex; align-items: baseline; gap: 6px; background: var(--accent); color: #fff; font-weight: 900; font-size: 1.15rem; padding: 12px 24px; border-radius: 99px; text-decoration: none; box-shadow: 0 4px 14px var(--shadow); }
+.playnow small { font-weight: 700; font-size: .85rem; opacity: .9; }
+.playnow:hover { filter: brightness(1.08); }
+.playnow:focus-visible { outline: 3px solid var(--fg); outline-offset: 3px; }
+@media (prefers-color-scheme: dark) { .playnow { color: #14121a; } }
+[data-app-live="false"] { display: none !important; }
