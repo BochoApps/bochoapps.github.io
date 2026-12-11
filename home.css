@@ -48,6 +48,8 @@ body.home {
 .home .btn-linkedin:hover { background: #0958a8; }
 .home .btn-mail { background: var(--card); color: var(--ink); border: 1.5px solid var(--line); }
 .home .btn-mail:hover { border-color: var(--soft); }
+.home .btn-kofi { background: #d23a36; color: #fff; box-shadow: 0 3px 0 #a12a27; }
+.home .btn-kofi:hover { background: #c1322e; }
 
 /* Section titles with a dashed rule, like a line drawn across the page */
 .home .section-title { font: 800 1.9rem/1 Fraunces, Georgia, serif; margin: 72px 0 28px; display: flex; align-items: center; gap: 14px; }
