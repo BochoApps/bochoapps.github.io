@@ -138,6 +138,8 @@ footer.split { display: flex; flex-wrap: wrap; justify-content: space-between; g
 @media (max-width: 420px) {
   .apphead { flex-direction: column; align-items: flex-start; }
   .site-header nav a { margin-left: 14px; }
+  /* Home on phones: the menu has room for two links; the workshop has its own section further down. */
+  .home .site-header nav a.nav-workshop { display: none; }
 }
 
 /* Android visitors: "Get it on Google Play" under the Tantealo card (shown by app-link.js once the app is live). */
@@ -178,3 +180,35 @@ footer.split { display: flex; flex-wrap: wrap; justify-content: space-between; g
 :root[data-theme="dark"] .theme-toggle .sun { display: none; }
 :root[data-theme="dark"] .theme-toggle .moon { display: block; }
 @media (max-width: 420px) { body:not(.home) .theme-toggle { width: 32px; height: 32px; margin-left: 10px; } }
+
+/* Own-content pages: guides, deck pages, workshop posts */
+.prose { max-width: 680px; }
+.prose p, .prose li { line-height: 1.7; }
+.prose h2 { font-size: 1.3rem; margin: 36px 0 10px; }
+.prose .lead { margin-top: 0; }
+.crumbs { margin: 0 0 6px; font-size: .9rem; font-weight: 700; color: var(--muted); }
+.crumbs a { text-decoration: none; }
+.byline { color: var(--muted); font-size: .9rem; font-weight: 700; margin: 0 0 24px; }
+.prose .chips { margin: 0 0 24px; }
+.prose .cta { margin-top: 32px; }
+.faq { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 12px 18px; margin: 10px 0; }
+.faq summary { font-weight: 800; cursor: pointer; }
+.faq p { margin: 8px 0 0; color: var(--muted); }
+.qlist { list-style: none; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.qcard { margin: 0; background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--accent); border-radius: 14px; padding: 14px 18px; }
+.qcard p { margin: 0 0 6px; font-weight: 800; line-height: 1.45; }
+.qcard ol { margin: 0; padding-left: 22px; color: var(--muted); font-size: .95rem; }
+.qcard ol li { margin: 2px 0; line-height: 1.45; }
+.postlist { list-style: none; padding: 0; display: grid; gap: 16px; margin-top: 28px; }
+.post { margin: 0; }
+.post a { display: block; background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 20px 22px; color: var(--fg); text-decoration: none; transition: transform .15s ease, box-shadow .15s ease; }
+.post a:hover { transform: translateY(-2px); box-shadow: 0 10px 28px var(--shadow); }
+.post h2, .post h3 { margin: 0 0 6px; font-size: 1.2rem; }
+.post p { margin: 0 0 10px; color: var(--muted); }
+.post .byline { margin: 0; }
+@media (max-width: 760px) { .qlist { grid-template-columns: 1fr; } }
+
+/* Home: "From the workshop" */
+.workshop-home { margin-top: 64px; }
+.workshop-home .postlist { margin-top: 0; }
+.workshop-home .more { margin: 16px 0 0; font-weight: 800; }

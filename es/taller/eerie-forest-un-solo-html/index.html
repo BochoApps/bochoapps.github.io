@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Un bosque entero en un solo archivo HTML · El taller de BochoApps</title>
+<meta name="description" content="Cómo Eerie Forest crea un bosque a la luz de la luna, con niebla, agua, animales y sonido, solo con código, en un archivo de unos 160 KB y con WebGPU.">
+<link rel="canonical" href="https://bochoapps.com/es/taller/eerie-forest-un-solo-html/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="BochoApps">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="Un bosque entero en un solo archivo HTML · El taller de BochoApps">
+<meta property="og:description" content="Cómo Eerie Forest crea un bosque a la luz de la luna, con niebla, agua, animales y sonido, solo con código, en un archivo de unos 160 KB y con WebGPU.">
+<meta property="og:url" content="https://bochoapps.com/es/taller/eerie-forest-un-solo-html/">
+<meta property="og:image" content="https://bochoapps.com/eerieforest/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="627">
+<meta property="og:image:alt" content="A low moon over a black pond in a misty forest">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="en" href="https://bochoapps.com/workshop/eerie-forest-one-html-file/">
+<link rel="alternate" hreflang="es" href="https://bochoapps.com/es/taller/eerie-forest-un-solo-html/">
+<link rel="alternate" hreflang="x-default" href="https://bochoapps.com/workshop/eerie-forest-one-html-file/">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+<link rel="preload" href="/fonts/nunito-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css">
+<script src="/theme.js"></script>
+</head>
+<body class="eerieforest">
+<main>
+<header class="site-header">
+ <a class="wordmark" href="/es/"><svg viewBox="0 0 64 40" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 33C8 22 18 14 31 14c9 0 15 4 18 9"/><path d="M49 23l2-8 4 6 5-3-1 9c1 4-2 7-7 7H12"/><path d="M12 34c-8 0-9-7-4-8 3-.5 5 2 3 4"/><path d="M52 28.5q2 1.5 4 0"/></svg><span>Bocho<b>Apps</b></span></a>
+ <nav><a href="/es/#apps">Apps</a><a href="/es/taller/">Taller</a><a href="https://www.linkedin.com/in/jmottosanchez/">Contacto</a><a class="lang" href="/workshop/eerie-forest-one-html-file/" hreflang="en" lang="en" aria-label="English"><svg viewBox="0 0 60 30" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><clipPath id="uk-t"><path d="M30 15h30v15zv15H0zH0V0zV0h30z"/></clipPath><rect width="60" height="30" fill="#012169"/><path d="M0 0l60 30M60 0L0 30" stroke="#fff" stroke-width="6"/><path d="M0 0l60 30M60 0L0 30" clip-path="url(#uk-t)" stroke="#C8102E" stroke-width="4"/><path d="M30 0v30M0 15h60" stroke="#fff" stroke-width="10"/><path d="M30 0v30M0 15h60" stroke="#C8102E" stroke-width="6"/></svg>EN</a><button class="theme-toggle" id="theme-toggle" type="button" data-to-dark="Cambiar a tema oscuro" data-to-light="Cambiar a tema claro" aria-label="Cambiar tema"><svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2.2M12 19.8V22M2 12h2.2M19.8 12H22M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M4.9 19.1l1.6-1.6M17.5 6.5l1.6-1.6"/></svg><svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z"/></svg></button></nav>
+</header>
+<article class="prose">
+<p class="crumbs"><a href="/es/taller/">El taller</a> ›</p>
+<h1>Un bosque entero en un solo archivo HTML</h1>
+<p class="byline">19 de diciembre de 2026 · Eerie Forest</p>
+<p><a href="/eerieforest/">Eerie Forest</a> es un bosque a la luz de la luna por el que puedes pasear en el navegador. Tiene árboles secos contra una luna baja, niebla que se acumula en las hondonadas, un arroyo, una capilla en ruinas con su cementerio, una cabaña con una ventana encendida, búhos, un ciervo, murciélagos y algunas cosas que pasan cuando no estás mirando del todo. Quiere ser bonito e inquietante, nunca un juego de terror.</p>
+<p>Lo que sorprende es el tamaño. Todo el bosque es un solo archivo HTML de unos 160 KB, menos de lo que pesaría casi cualquier foto. No contiene imágenes, ni modelos 3D, ni archivos de sonido. Todo se crea con código al abrir la página.</p>
+<h2>Por qué hacerlo todo con código</h2>
+<p>Empezó como un reto: ¿cuánto mundo cabe en un solo archivo? La regla era sencilla. Si algo se puede describir con una fórmula, se describe en vez de guardarlo. Un árbol es un tronco que se divide en ramas, con un poco de azar en cada división. El suelo es una altura para cada punto, hecha con capas de ruido. La niebla es una densidad que aumenta cerca del suelo y en las hondonadas. Hasta los sonidos, el viento, los búhos y los pasos, salen de ruido y ondas simples.</p>
+<p>El bosque es siempre el mismo, porque el azar parte de una semilla fija. Eso importa: la cabaña, la capilla y el círculo de piedras están donde dice el mapa, y los árboles de alrededor crecen igual en cualquier ordenador.</p>
+<h2>WebGPU</h2>
+<p>Dibujar miles de árboles, plantas y luces en movimiento con fluidez en un navegador exige la tarjeta gráfica, y WebGPU es la nueva forma que tienen las páginas web de usarla. Se parece más a cómo hablan con el hardware los juegos actuales, y deja que la página ejecute sus propios programas pequeños, los shaders, en la tarjeta gráfica: para el terreno, los árboles, el agua y la niebla.</p>
+<p>El precio es que solo funciona en navegadores recientes de ordenador: hoy Chrome y Edge, y otros en camino. En el móvil aparece un aviso en lugar del bosque, porque todavía no tiene controles táctiles.</p>
+<h2>Que funcione en ordenadores normales</h2>
+<p>Unas pocas ideas hacen casi todo el trabajo:</p>
+<ul><li><strong>Terreno que se simplifica con la distancia.</strong> Cerca de ti el suelo tiene mucho detalle; a lo lejos usa triángulos mucho más grandes. No se nota, porque lo lejano se ve pequeño.</li><li><strong>Una cuadrícula de luces.</strong> Los fuegos fatuos, las luciérnagas y la ventana de la cabaña dan luz. En vez de comprobar cada luz para cada píxel, el mundo se divide en celdas de 4 metros, y cada celda guarda una lista corta de las luces que le llegan.</li><li><strong>Niebla por capas.</strong> La niebla del suelo y los rayos de luna se calculan a menos resolución y luego se mezclan, que se ve casi igual y cuesta mucho menos.</li><li><strong>Una página que se adapta.</strong> Si el ordenador no puede, el bosque baja primero la resolución y después la distancia de dibujado, hasta que vuelve a ir fluido.</li></ul>
+<h2>Probar lo que no se puede probar solo a ojo</h2>
+<p>Un bosque que cambia en cada fotograma es difícil de probar. El proyecto tiene unos puntos de vista fijos y un recorrido en vuelo, y un script los dibuja en la tarjeta gráfica de verdad y guarda las imágenes. Cuando algo cambia, las imágenes nuevas se comparan con las anteriores, y la diferencia se mide contra el parpadeo normal entre dos ejecuciones de la misma versión. Una prueba de rendimiento recorre el mismo camino durante 60 segundos y apunta cuánto tarda cada parte del fotograma.</p>
+<h2>Lo siguiente</h2>
+<p>Controles táctiles, para poder pasear desde una tableta, y más momentos pequeños que hagan que la gente se pare a mirar alrededor. Si tienes un ordenador con Chrome o Edge, <a href="/eerieforest/">date un paseo</a>, y no pierdas de vista la linde del bosque.</p>
+<p class="links"><a href="/es/taller/">Más del taller</a> · <a href="/eerieforest/">Pasear por el bosque</a></p>
+</article>
+<footer class="split"><span>© 2026 BochoApps · Hecho a mano en Madrid</span><a href="mailto:support@bochoapps.com">support@bochoapps.com</a></footer>
+</main>
+</body>
+</html>

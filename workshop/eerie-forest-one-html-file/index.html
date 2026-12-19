@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A whole forest in one HTML file · BochoApps workshop</title>
+<meta name="description" content="How Eerie Forest builds a moonlit forest with fog, water, creatures and sound from code alone, in a single file of about 160 KB, using WebGPU.">
+<link rel="canonical" href="https://bochoapps.com/workshop/eerie-forest-one-html-file/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="BochoApps">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="A whole forest in one HTML file · BochoApps workshop">
+<meta property="og:description" content="How Eerie Forest builds a moonlit forest with fog, water, creatures and sound from code alone, in a single file of about 160 KB, using WebGPU.">
+<meta property="og:url" content="https://bochoapps.com/workshop/eerie-forest-one-html-file/">
+<meta property="og:image" content="https://bochoapps.com/eerieforest/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="627">
+<meta property="og:image:alt" content="A low moon over a black pond in a misty forest">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="en" href="https://bochoapps.com/workshop/eerie-forest-one-html-file/">
+<link rel="alternate" hreflang="es" href="https://bochoapps.com/es/taller/eerie-forest-un-solo-html/">
+<link rel="alternate" hreflang="x-default" href="https://bochoapps.com/workshop/eerie-forest-one-html-file/">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+<link rel="preload" href="/fonts/nunito-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css">
+<script src="/theme.js"></script>
+</head>
+<body class="eerieforest">
+<main>
+<header class="site-header">
+ <a class="wordmark" href="/"><svg viewBox="0 0 64 40" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 33C8 22 18 14 31 14c9 0 15 4 18 9"/><path d="M49 23l2-8 4 6 5-3-1 9c1 4-2 7-7 7H12"/><path d="M12 34c-8 0-9-7-4-8 3-.5 5 2 3 4"/><path d="M52 28.5q2 1.5 4 0"/></svg><span>Bocho<b>Apps</b></span></a>
+ <nav><a href="/#apps">Apps</a><a href="/workshop/">Workshop</a><a href="https://www.linkedin.com/in/jmottosanchez/">Contact</a><a class="lang" href="/es/taller/eerie-forest-un-solo-html/" hreflang="es" lang="es" aria-label="Español"><svg viewBox="0 0 3 2" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="3" height="2" fill="#AA151B"/><rect y=".5" width="3" height="1" fill="#F1BF00"/></svg>ES</a><button class="theme-toggle" id="theme-toggle" type="button" data-to-dark="Switch to dark theme" data-to-light="Switch to light theme" aria-label="Switch theme"><svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2.2M12 19.8V22M2 12h2.2M19.8 12H22M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M4.9 19.1l1.6-1.6M17.5 6.5l1.6-1.6"/></svg><svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z"/></svg></button></nav>
+</header>
+<article class="prose">
+<p class="crumbs"><a href="/workshop/">The workshop</a> ›</p>
+<h1>A whole forest in one HTML file</h1>
+<p class="byline">19 December 2026 · Eerie Forest</p>
+<p><a href="/eerieforest/">Eerie Forest</a> is a moonlit forest you can walk through in your browser. It has dead trees against a low moon, fog that pools in the hollows, a stream, a ruined chapel with a graveyard, a hut with one lit window, owls, a deer, bats and a few things that happen when you are not quite looking. It is meant to be beautiful and a little unsettling, never a horror game.</p>
+<p>What surprises people is the size. The whole forest is one HTML file of about 160 KB, smaller than most photos on this page would be. There are no images, no 3D models and no sound files in it. Everything is made by code when the page opens.</p>
+<h2>Why make everything from code</h2>
+<p>It started as a challenge: how much world can you fit in a single file? The rule was simple. If something can be described by a formula, describe it instead of storing it. A tree is a trunk that splits into branches, with a bit of randomness at every split. The ground is a height for every point, built from layers of noise. Fog is a density that is thicker near the ground and in the hollows. Even the sounds, the wind, the owls and the footsteps, are built from noise and simple waves.</p>
+<p>The forest is the same every time, because the randomness starts from a fixed seed. That matters: the hut, the chapel and the stone circle sit where the layout says they do, and the trees around them grow the same way on every computer.</p>
+<h2>WebGPU</h2>
+<p>Drawing thousands of trees, plants and moving lights at a smooth frame rate in a browser needs the graphics card, and WebGPU is the new way for web pages to use it. It is closer to how modern games talk to the hardware, and it lets the page run its own small programs, shaders, on the graphics card for the terrain, the trees, the water and the fog.</p>
+<p>The cost is that it only works in recent browsers on desktop computers: Chrome and Edge today, with others on the way. Phones get a message instead of the forest, because there are no touch controls yet.</p>
+<h2>Making it run on ordinary computers</h2>
+<p>A few ideas do most of the work:</p>
+<ul><li><strong>Terrain that gets simpler with distance.</strong> Near you the ground is detailed; far away it uses much bigger triangles. You never notice, because far things are small on screen.</li><li><strong>A grid of lights.</strong> The wisps, fireflies and the hut window all give off light. Instead of checking every light for every pixel, the world is split into 4-metre cells, and each cell keeps a short list of the lights that reach it.</li><li><strong>Fog in layers.</strong> The ground fog and the moonbeams are calculated at a lower resolution and then blended in, which looks almost the same and costs much less.</li><li><strong>A page that adapts.</strong> If the computer struggles, the forest first lowers its resolution, then its draw distance, until it runs smoothly again.</li></ul>
+<h2>Testing something you cannot test by eye alone</h2>
+<p>A forest that is different on every frame is hard to test. The project has a set of fixed viewpoints and a fly-through path, and a script renders them on the real graphics card and saves the images. When something changes, the new images are compared with the old ones, and the difference is measured against the normal flicker between two runs of the same build. A benchmark flies the same path for 60 seconds and records how long each part of the frame takes.</p>
+<h2>What is next</h2>
+<p>Touch controls, so it can be walked on a tablet, and more of the small scripted moments that make people stop and look around. If you have a desktop computer with Chrome or Edge, <a href="/eerieforest/">go for a walk</a>, and keep an eye on the tree line.</p>
+<p class="links"><a href="/workshop/">More from the workshop</a> · <a href="/eerieforest/">Walk the forest</a></p>
+</article>
+<footer class="split"><span>© 2026 BochoApps · Made by hand in Madrid</span><a href="mailto:support@bochoapps.com">support@bochoapps.com</a></footer>
+</main>
+</body>
+</html>
