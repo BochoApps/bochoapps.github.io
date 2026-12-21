@@ -27,25 +27,25 @@
  <url>
   <loc>https://bochoapps.com/touchit/</loc>
   <xhtml:link rel="alternate" hreflang="en" href="https://bochoapps.com/touchit/"/>
-  <xhtml:link rel="alternate" hreflang="es" href="https://bochoapps.com/es/touchit/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://bochoapps.com/touchit/es/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://bochoapps.com/touchit/"/>
  </url>
  <url>
-  <loc>https://bochoapps.com/es/touchit/</loc>
+  <loc>https://bochoapps.com/touchit/es/</loc>
   <xhtml:link rel="alternate" hreflang="en" href="https://bochoapps.com/touchit/"/>
-  <xhtml:link rel="alternate" hreflang="es" href="https://bochoapps.com/es/touchit/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://bochoapps.com/touchit/es/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://bochoapps.com/touchit/"/>
  </url>
  <url>
   <loc>https://bochoapps.com/wallpaperheaven/</loc>
   <xhtml:link rel="alternate" hreflang="en" href="https://bochoapps.com/wallpaperheaven/"/>
-  <xhtml:link rel="alternate" hreflang="es" href="https://bochoapps.com/es/wallpaperheaven/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://bochoapps.com/wallpaperheaven/es/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://bochoapps.com/wallpaperheaven/"/>
  </url>
  <url>
-  <loc>https://bochoapps.com/es/wallpaperheaven/</loc>
+  <loc>https://bochoapps.com/wallpaperheaven/es/</loc>
   <xhtml:link rel="alternate" hreflang="en" href="https://bochoapps.com/wallpaperheaven/"/>
-  <xhtml:link rel="alternate" hreflang="es" href="https://bochoapps.com/es/wallpaperheaven/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://bochoapps.com/wallpaperheaven/es/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://bochoapps.com/wallpaperheaven/"/>
  </url>
  <url><loc>https://bochoapps.com/tantealo/</loc></url>

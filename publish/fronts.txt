@@ -1,4 +1,0 @@
-# Repos whose site/ folder is added to bochoapps.com when it is published.
-# <BochoApps repo> <folders it owns>...
-wallpaperheaven-web wallpaperheaven es/wallpaperheaven
-touchit-web touchit es/touchit
