@@ -13,16 +13,16 @@
   <xhtml:link rel="alternate" hreflang="x-default" href="https://bochoapps.com/"/>
  </url>
  <url>
-  <loc>https://bochoapps.com/tantealo-app/</loc>
-  <xhtml:link rel="alternate" hreflang="en" href="https://bochoapps.com/tantealo-app/"/>
-  <xhtml:link rel="alternate" hreflang="es" href="https://bochoapps.com/es/tantealo-app/"/>
-  <xhtml:link rel="alternate" hreflang="x-default" href="https://bochoapps.com/tantealo-app/"/>
+  <loc>https://bochoapps.com/tantealo/about/</loc>
+  <xhtml:link rel="alternate" hreflang="en" href="https://bochoapps.com/tantealo/about/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://bochoapps.com/tantealo/es/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://bochoapps.com/tantealo/about/"/>
  </url>
  <url>
-  <loc>https://bochoapps.com/es/tantealo-app/</loc>
-  <xhtml:link rel="alternate" hreflang="en" href="https://bochoapps.com/tantealo-app/"/>
-  <xhtml:link rel="alternate" hreflang="es" href="https://bochoapps.com/es/tantealo-app/"/>
-  <xhtml:link rel="alternate" hreflang="x-default" href="https://bochoapps.com/tantealo-app/"/>
+  <loc>https://bochoapps.com/tantealo/es/</loc>
+  <xhtml:link rel="alternate" hreflang="en" href="https://bochoapps.com/tantealo/about/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://bochoapps.com/tantealo/es/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://bochoapps.com/tantealo/about/"/>
  </url>
  <url>
   <loc>https://bochoapps.com/touchit/</loc>
@@ -50,16 +50,16 @@
  </url>
  <url><loc>https://bochoapps.com/tantealo/</loc></url>
  <url><loc>https://bochoapps.com/eerieforest/</loc></url>
- <url><loc>https://bochoapps.com/tantealo-app/how-to-play/</loc></url>
- <url><loc>https://bochoapps.com/es/tantealo-app/como-jugar/</loc></url>
- <url><loc>https://bochoapps.com/tantealo-app/decks/classic/</loc></url>
- <url><loc>https://bochoapps.com/es/tantealo-app/mazos/clasico/</loc></url>
- <url><loc>https://bochoapps.com/tantealo-app/decks/pirates/</loc></url>
- <url><loc>https://bochoapps.com/es/tantealo-app/mazos/piratas/</loc></url>
- <url><loc>https://bochoapps.com/tantealo-app/decks/medieval/</loc></url>
- <url><loc>https://bochoapps.com/es/tantealo-app/mazos/medieval/</loc></url>
- <url><loc>https://bochoapps.com/tantealo-app/decks/school-of-magic/</loc></url>
- <url><loc>https://bochoapps.com/es/tantealo-app/mazos/escuela-de-magia/</loc></url>
+ <url><loc>https://bochoapps.com/tantealo/how-to-play/</loc></url>
+ <url><loc>https://bochoapps.com/tantealo/es/como-jugar/</loc></url>
+ <url><loc>https://bochoapps.com/tantealo/decks/classic/</loc></url>
+ <url><loc>https://bochoapps.com/tantealo/es/mazos/clasico/</loc></url>
+ <url><loc>https://bochoapps.com/tantealo/decks/pirates/</loc></url>
+ <url><loc>https://bochoapps.com/tantealo/es/mazos/piratas/</loc></url>
+ <url><loc>https://bochoapps.com/tantealo/decks/medieval/</loc></url>
+ <url><loc>https://bochoapps.com/tantealo/es/mazos/medieval/</loc></url>
+ <url><loc>https://bochoapps.com/tantealo/decks/school-of-magic/</loc></url>
+ <url><loc>https://bochoapps.com/tantealo/es/mazos/escuela-de-magia/</loc></url>
  <url><loc>https://bochoapps.com/workshop/</loc></url>
  <url><loc>https://bochoapps.com/workshop/eerie-forest-one-html-file/</loc></url>
  <url><loc>https://bochoapps.com/workshop/tantealo-phones-stay-quiet/</loc></url>
